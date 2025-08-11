@@ -1,0 +1,124 @@
+/* Headers.css */
+
+/* Styling the Ant Design Header */
+.ant-layout-header {
+  background: #ffffff !important;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+}
+
+/* Title: Paps Store */
+.ant-typography {
+  margin: 10px;
+  color: #1890ff !important;
+  font-weight: bold;
+  font-size: 20px;
+  white-space: nowrap;
+}
+
+/* Search bar */
+.ant-input-search {
+  max-width: 400px;
+  flex: 1;
+  margin: auto 10px;
+}
+
+/* Header main container */
+.header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  padding: 0 20px;
+  background-color: #131921; /* final chosen background */
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  gap: 16px;
+}
+
+/* Title inside header */
+.header-title {
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: white;
+}
+
+/* Category filter dropdown */
+.category-filter {
+  position: static;
+  min-width: 150px;
+  margin-right: 20px;
+}
+
+.category-filter .ant-select-selection-item {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.category-filter .ant-select-dropdown {
+  word-wrap: break-word;
+  max-width: 250px;
+}
+
+/* Header options section */
+.header-options {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: auto auto;
+  position: static;
+}
+
+/* Location button container */
+.location-button-container {
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Location button style */
+.location-button {
+  color: #1890ff;
+  width: 100%;
+  justify-content: flex-start;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 0;
+}
+
+/* Icon spacing */
+.anticon {
+  margin-right: 5px;
+}
+
+/* Common box style for location, login, orders, cart */
+.location-box,
+.login-box,
+.order-box,
+.cart-box {
+  display: flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 5px;
+  background-color: #f5f5f5;
+  max-width: 150px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Truncated text for location display */
+.location-text {
+  display: inline-block;
+  max-width: 110px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: middle;
+}
